@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/466be93e9c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <a class="navbar-brand" href="#">ELYSIUM</a>
+
+            <ul class="navbar-nav mx-auto mt-2 mt-lg-0">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only"></span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="collection.html">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Maison</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+
+        <form class="form-inline my-2 my-lg-0 d-flex gap-4">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass my-auto" style="font-size: 24px; margin-right: 20px;"></i>
+        </form>
+
+        <i class="fa-regular fa-heart my-auto" style="font-size: 24px; margin-right: 20px;"></i>
+
+        <div class="cart-icon" id="cart-icon">
+            <i class="fa-solid fa-cart-shopping my-auto" style="font-size: 24px; margin-right: 20px;"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <div id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart">×</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-bottom">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <button>View Cart</button>
+            <button>Checkout</button>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1 class="heading">Scent is the <span class="memory">memory</span> you wear.</h1>
+        <h6 class="tag">Handcrafted perfumes, made in small batches for lasting quality.</h6>
+
+        <div>
+            <a href="collection.html"><button>Shop The Collection</button></a>
+            <a href=""><button>Our Story</button></a>
+        </div>
+    </div>
+
+    <div class="featured">
+        <div class="feat">
+            <h6></h6>
+            <h2>Featured Perfumes</h2>
+            <p>Handpicked selection of premium fragnances for every mood and occasion.</p>
+        </div>
+
+        <div class="d-flex">
+            <div class="perf"
+                data-name="Amber Eclipse"
+                data-price="126"
+                data-image="asset/oriental/oriental1.jpg">
+
+                <div class="perfume">
+                    <img src="asset/oriental/oriental1.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Oriental</h5>
+                    <h4>Amber Eclipse</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$126.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="perf"
+                data-name="Royal Oud"
+                data-price="130"
+                data-image="asset/woody/woody1.jpg">
+
+                <div class="perfume">
+                    <img src="asset/woody/woody1.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Woody Oriental</h5>
+                    <h4>Royal Oud</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$130.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="perf"
+                data-name="Coastal Mist"
+                data-price="89"
+                data-image="asset/aquatic/aquatic1.jpg">
+
+                <div class="perfume">
+                    <img src="asset/aquatic/aquatic1.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Aquatic</h5>
+                    <h4>Coastal Mist</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$89.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="perf"
+                data-name="Midnight Rose"
+                data-price="75"
+                data-image="asset/floralAssets/floral2.jpg">
+
+                <div class="perfume">
+                    <img src="asset/floralAssets/floral2.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Floral</h5>
+                    <h4>Midnight Rose</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$75.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="perf"
+                data-name="Highland Moss"
+                data-price="140"
+                data-image="asset/green/green1.jpg">
+
+                <div class="perfume">
+                    <img src="asset/green/green1.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Green</h5>
+                    <h4>Highland Moss</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$140.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="perf"
+                data-name="Golden Citrus"
+                data-price="150"
+                data-image="asset/citrus/citrus1.jpg">
+
+                <div class="perfume">
+                    <img src="asset/citrus/citrus1.jpg" alt="">
+                    <button class="favorite-btn" type="button">♡</button>
+                </div>
+
+                <div class="cap">
+                    <h5>Citrus</h5>
+                    <h4>Golden Citrus</h4>
+                    <div class="stars">
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9733;</span>
+                        <span>&#9734;</span>
+                        <span>&#9734;</span>
+                    </div>
+                    <p class="num">4.8 (120)</p>
+                    <h4>$150.00</h4>
+                    <button class="add-cart-btn px-4 py-1" type="button">Add to cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="better">
+        <div><span class="ic"><i class="fa-solid fa-spray-can-sparkles"></i></span><span class="px-4">100% Authentic</span></div>
+        <div><span class="ic"><i class="fa-solid fa-truck-fast"></i></span><span class="px-4">Fast Delivery</span></div>
+        <div><span class="ic"><i class="fa-solid fa-rotate-right"></i></span><span class="px-4">Easy Returns</span></div>
+        <div><span class="ic"><i class="fa-solid fa-lock"></i></span><span class="px-4">Secure Payement</span></div>
+    </div>
+
+    <div class="footer">
+        <div class="d-flex justify-content-between ml-8">
+            <div>
+                <h3>SIGN UP FOR 10% OFF</h3>
+                <p>Subscribe to get special offers & once-in-a-lifetime deals.</p>
+                <form class="form-inline">
+                    <input class="form-control px-1 py-1" type="text" placeholder="Enter your email here" aria-label="Email">
+                </form>
+            </div>
+
+            <div class="d-flex g-5 lis">
+                <div class="mx-5">
+                    <h6>PRODUCTS</h6>
+                    <a href=""><p>Featured</p></a>
+                    <a href=""><p>Category</p></a>
+                    <a href=""><p>New Arrival</p></a>
+                    <a href=""><p>Best Seller</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ABOUT US</h6>
+                    <a href=""><p>Our Story</p></a>
+                    <a href=""><p>Made with care</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ASSISTANCE</h6>
+                    <a href=""><p>Terms & Condition</p></a>
+                    <a href=""><p>Privacy Policy</p></a>
+                    <a href=""><p>Accebility</p></a>
+                </div>
+            </div>
+        </div>
+
+        <h2>ELYSIUM</h2>
+        <hr>
+
+        <div class="d-flex justify-content-between">
+            <div class="d-flex ico">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+
+            <div><i class="fa-regular fa-copyright"></i>2026, All rights reserved</div>
+        </div>
+    </div>
+
+    <script src="jquery-4.0.0.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

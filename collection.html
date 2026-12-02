@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | ELYSIUM</title>
+
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">ELYSIUM</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarTogglerDemo01"
+                aria-controls="navbarTogglerDemo01"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="collection.html">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#favorites" aria-label="Favorites">
+                        <i class="fa-regular fa-heart"></i>
+                    </a>
+
+                    <div class="cart-icon" id="cart-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-bottom">
+            <h4>Total: $<span id="cart-total">0.00</span></h4>
+            <button id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+
+    <section class="container-fluid" style="padding-top: 110px;">
+        <div class="coltext">
+            <h1>Our Collection</h1>
+            <p>Find the fragrance that matches your personality.</p>
+        </div>
+
+        <div class="row">
+            <aside class="col-md-3">
+                <h4>Filter by scent</h4>
+
+                <ul class="left">
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="floral">
+                            Floral
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="citrus">
+                            Citrus
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="oud">
+                            Oud
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="oriental">
+                            Oriental
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="green">
+                            Green
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="checkbox" class="filter-checkbox" value="aquatic">
+                            Aquatic
+                        </label>
+                    </li>
+                </ul>
+            </aside>
+
+            <div class="col-md-9">
+                <div class="row g-4">
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="oriental oud">
+                        <div class="perf">
+                            <button class="favorite-btn" type="button" aria-label="Add Amber Eclipse to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <img src="asset/oriental/oriental1.jpg" class="perfumes" alt="Amber Eclipse">
+                        </div>
+                        <a href="#" class="bot">
+                            <h3 class="top">Amber Eclipse</h3>
+                        </a>
+                        <p class="desc">Warm amber with a rich, sensual finish.</p>
+                        <div class="disp">
+                            <p class="price">$126</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Amber Eclipse"
+                                data-price="126"
+                                data-image="asset/oriental/oriental1.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="oud woody">
+                        <div class="perf">
+                            <button class="favorite-btn" type="button" aria-label="Add Royal Oud to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <img src="asset/woody/woody1.jpg" class="perfumes" alt="Royal Oud">
+                        </div>
+                        <a href="#" class="bot">
+                            <h3 class="top">Royal Oud</h3>
+                        </a>
+                        <p class="desc">Deep oud with elegant woody notes.</p>
+                        <div class="disp">
+                            <p class="price">$130</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Royal Oud"
+                                data-price="130"
+                                data-image="asset/woody/woody1.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="aquatic">
+                        <div class="perf">
+                            <button class="favorite-btn" type="button" aria-label="Add Coastal Mist to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <img src="asset/aquatic/aquatic1.jpg" class="perfumes" alt="Coastal Mist">
+                        </div>
+                        <a href="#" class="bot">
+                            <h3 class="top">Coastal Mist</h3>
+                        </a>
+                        <p class="desc">A fresh aquatic scent inspired by the sea.</p>
+                        <div class="disp">
+                            <p class="price">$89</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Coastal Mist"
+                                data-price="89"
+                                data-image="asset/aquatic/aquatic1.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="floral">
+                        
+                    <div class="perf">
+                        <button class="favorite-btn" type="button" aria-label="Add Midnight Rose to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <a href="floral.html">
+                            <img src="asset/floralAssets/floral2.jpg" class="perfumes" alt="Midnight Rose">
+                        </a>
+                    </div>
+
+                        <a href="floral.html" class="bot">
+                            <h3 class="top">Midnight Rose</h3>
+                        </a>
+                        <p class="desc">Romantic florals with a mysterious touch.</p>
+                        <div class="disp">
+                            <p class="price">$75</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Midnight Rose"
+                                data-price="75"
+                                data-image="asset/floralAssets/floral2.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="green">
+                        <div class="perf">
+                            <button class="favorite-btn" type="button" aria-label="Add Highland Moss to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <img src="asset/green/green1.jpg" class="perfumes" alt="Highland Moss">
+                        </div>
+                        <a href="#" class="bot">
+                            <h3 class="top">Highland Moss</h3>
+                        </a>
+                        <p class="desc">Earthy green notes with a clean finish.</p>
+                        <div class="disp">
+                            <p class="price">$140</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Highland Moss"
+                                data-price="140"
+                                data-image="asset/green/green1.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 perfume" data-family="citrus">
+                        <div class="perf">
+                            <button class="favorite-btn" type="button" aria-label="Add Golden Citrus to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <img src="asset/citrus/citrus1.jpg" class="perfumes" alt="Golden Citrus">
+                        </div>
+                        <a href="#" class="bot">
+                            <h3 class="top">Golden Citrus</h3>
+                        </a>
+                        <p class="desc">Bright citrus notes for an uplifting scent.</p>
+                        <div class="disp">
+                            <p class="price">$150</p>
+                            <button class="add-cart-btn btn btn-dark"
+                                data-name="Golden Citrus"
+                                data-price="150"
+                                data-image="asset/citrus/citrus1.jpg">Add to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="footer">
+        <div class="d-flex justify-content-between ml-8">
+            <div>
+                <h3>SIGN UP FOR 10% OFF</h3>
+                <p>Subscribe to get special offers & once-in-a-lifetime deals.</p>
+                <form class="form-inline">
+                    <input class="form-control px-1 py-1" type="text" placeholder="Enter your email here" aria-label="Email">
+                </form>
+            </div>
+
+            <div class="d-flex g-5 lis">
+                <div class="mx-5">
+                    <h6>PRODUCTS</h6>
+                    <a href=""><p>Featured</p></a>
+                    <a href=""><p>Category</p></a>
+                    <a href=""><p>New Arrival</p></a>
+                    <a href=""><p>Best Seller</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ABOUT US</h6>
+                    <a href=""><p>Our Story</p></a>
+                    <a href=""><p>Made with care</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ASSISTANCE</h6>
+                    <a href=""><p>Terms & Condition</p></a>
+                    <a href=""><p>Privacy Policy</p></a>
+                    <a href=""><p>Accebility</p></a>
+                </div>
+            </div>
+        </div>
+
+        <h2>ELYSIUM</h2>
+        <hr>
+
+        <div class="d-flex justify-content-between">
+            <div class="d-flex ico">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+
+            <div><i class="fa-regular fa-copyright"></i>2026, All rights reserved</div>
+        </div>
+    </div>
+
+    <!-- <footer class="footer" id="about">
+        <div class="d-flex justify-content-between">
+            <div>
+                <h3>ELYSIUM</h3>
+                <p class="te">Discover a fragrance that feels like you.</p>
+            </div>
+
+            <div class="lis">
+                <h6>Explore</h6>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="collection.html">Collection</a></p>
+            </div>
+
+            <div class="lis">
+                <h6>Contact</h6>
+                <p><a href="mailto:info@elysium.com">Email us</a></p>
+            </div>
+        </div>
+    </footer> -->
+
+    <script src="jquery-4.0.0.js"></script>
+    <script src="script.js"></script>
+    <script src="bootstrap.bundle.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $(".favorite-btn").on("click", function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                $(this).toggleClass("favorited");
+
+                if ($(this).hasClass("favorited")) {
+                    $(this).find("i")
+                        .removeClass("fa-regular")
+                        .addClass("fa-solid");
+                } else {
+                    $(this).find("i")
+                        .removeClass("fa-solid")
+                        .addClass("fa-regular");
+                }
+            });
+
+            $(".filter-checkbox").on("change", function () {
+                let selectedFamilies = [];
+
+                $(".filter-checkbox:checked").each(function () {
+                    selectedFamilies.push($(this).val().toLowerCase());
+                });
+
+                $(".perfume").each(function () {
+                    let families = ($(this).attr("data-family") || "").toLowerCase();
+                    let showCard = selectedFamilies.length === 0;
+
+                    selectedFamilies.forEach(function (family) {
+                        if (families.includes(family)) {
+                            showCard = true;
+                        }
+                    });
+
+                    $(this).toggle(showCard);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

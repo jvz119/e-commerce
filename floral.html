@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>floral</title>
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="floral.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/466be93e9c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+            <a class="navbar-brand" href="index.html">ELYSIUM</a>
+            <ul class="navbar-nav mx-auto mt-2 mt-lg-0">
+                <li class="nav-item active">
+                    <a class="nav-link" href="index.html">Home <span class="sr-only"></span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="collection.html">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Maison</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+
+        <form class="form-inline my-2 my-lg-0 d-flex gap-4">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass my-auto" style="font-size: 24px; margin-right: 20px;"></i>
+        </form>
+
+        <i class="fa-regular fa-heart my-auto" style="font-size: 24px; margin-right: 20px;"></i>
+
+        <div class="cart-icon my-auto" id="cart-icon" style="margin-right: 20px;">
+            <i class="fa-solid fa-cart-shopping" style="font-size: 24px;"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <div id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart">&times;</button>
+        </div>
+        <div id="cart-items"></div>
+        <div class="cart-bottom">
+            <h4>Total: $<span id="cart-total">0.00</span></h4>
+            <button id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between">
+        <div class="perfume">
+            <img src="asset/floralAssets/floral.jpg" alt="Velvet Jasmine perfume" class="perfumes">
+            <button class="favorite-btn" type="button" aria-label="Add Velvet Jasmine to favorites">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+
+        <div class="jas" data-name="Velvet Jasmine" data-price="120" data-image="asset/floralAssets/floral.jpg">
+            <h1>Velvet Jasmine</h1>
+            <br>
+            <p><span class="key">Scent Type:</span> <span>Soft Floral</span></p>
+            <p><span class="key">Fragrance Family:</span> <span>Floral</span></p>
+            <p><span class="key">Key Notes:</span> <span>Jasmine Sambac | Soft Musk | Lily of the Valley</span></p>
+
+            <p class="but">
+                <span class="key">Size: </span>
+                <span>
+                    <button type="button" class="px-4 py-1 size-btn">50ml</button>
+                    <button type="button" class="px-4 py-1 size-btn active">100ml</button>
+                    <button type="button" class="px-4 py-1 size-btn">150ml</button>
+                </span>
+            </p>
+
+            <p class="key">$120.00</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <div class="d-flex bott">
+        <div class="getlower">
+            <h4>YOU MAY ALSO LIKE</h4>
+
+            <a href="floral.html">
+                <img src="asset/floralAssets/floral1.jpg" alt="Floral perfume 1">
+            </a>
+
+            <a href="floral.html">
+                <img src="asset/floralAssets/floral2.jpg" alt="Floral perfume 2">
+            </a>
+
+            <a href="floral.html">
+                <img src="asset/floralAssets/floral3.jpg" alt="Floral perfume 3">
+            </a>
+        </div>
+
+        <div>
+            <div class="butt">
+                <button type="button" id="decrease-product">-</button>
+                <span id="product-quantity">1</span>
+                <button type="button" id="increase-product">+</button>
+
+                <button type="button"
+                    class="add-cart-btn"
+                    data-name="Velvet Jasmine"
+                    data-price="120"
+                    data-image="asset/floralAssets/floral.jpg">
+                    Add to cart
+                </button>
+            </div>
+
+            <p class="key">Fragrance Description:</p>
+            <p>
+                A smooth, timeless floral blend carefully crafted to wrap you in understated elegance. <br>
+                Opening with luminous blooms and unfolding into a serene heart, <br>
+                this fragrance leaves a soft, lingering trail of delicate white petals that <br>
+                feels effortless, captivating, and eternally classic. A smooth, timeless floral blend designed <br>
+                to leave a soft, delicate trail of fresh white flowers.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="d-flex justify-content-between ml-8">
+            <div>
+                <h3>SIGN UP FOR 10% OFF</h3>
+                <p>Subscribe to get special offers & once-in-a-lifetime deals.</p>
+                <form class="form-inline">
+                    <input class="form-control px-1 py-1" type="text" placeholder="Enter your email here" aria-label="Email">
+                </form>
+            </div>
+
+            <div class="d-flex g-5 lis">
+                <div class="mx-5">
+                    <h6>PRODUCTS</h6>
+                    <a href=""><p>Featured</p></a>
+                    <a href="collection.html"><p>Category</p></a>
+                    <a href=""><p>New Arrival</p></a>
+                    <a href=""><p>Best Seller</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ABOUT US</h6>
+                    <a href=""><p>Our Story</p></a>
+                    <a href=""><p>Made with care</p></a>
+                </div>
+
+                <div class="mx-5">
+                    <h6>ASSISTANCE</h6>
+                    <a href=""><p>Terms & Condition</p></a>
+                    <a href=""><p>Privacy Policy</p></a>
+                    <a href=""><p>Accessibility</p></a>
+                </div>
+            </div>
+        </div>
+
+        <h2>ELYSIUM</h2>
+        <hr>
+
+        <div class="d-flex justify-content-between">
+            <div class="d-flex ico">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-tiktok"></i>
+            </div>
+            <div><i class="fa-regular fa-copyright"></i> 2026, All rights reserved</div>
+        </div>
+    </div>
+
+    <script src="jquery-4.0.0.js"></script>
+    <script src="script.js"></script>
+    <script src="bootstrap.bundle.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            let quantity = 1;
+
+            $("#increase-product").on("click", function () {
+                quantity++;
+                $("#product-quantity").text(quantity);
+            });
+
+            $("#decrease-product").on("click", function () {
+                if (quantity > 1) {
+                    quantity--;
+                    $("#product-quantity").text(quantity);
+                }
+            });
+
+            $(".size-btn").on("click", function () {
+                $(".size-btn").removeClass("active");
+                $(this).addClass("active");
+            });
+
+            $(".favorite-btn").on("click", function (event) {
+                event.preventDefault();
+                $(this).toggleClass("favorited");
+
+                if ($(this).hasClass("favorited")) {
+                    $(this).find("i").removeClass("fa-regular").addClass("fa-solid");
+                } else {
+                    $(this).find("i").removeClass("fa-solid").addClass("fa-regular");
+                }
+            });
+
+            $(".add-cart-btn").on("click", function () {
+                $(this).attr("data-quantity", quantity);
+            });
+        });
+    </script>
+</body>
+</html>
